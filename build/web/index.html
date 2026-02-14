@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Buttons with Links</title>
+  <style>
+    .button-container {
+      display: flex;
+      gap: 55px;
+      padding: 250px;
+      padding-left: 400px;
+    }
+
+    .btn {
+      text-decoration: none;
+      padding: 20px 50px;
+      background-color: blueviolet;
+      color: white;
+      border-radius: 20px;
+      font-family: sans-serif;
+      font-size: 16px;
+      transition: background-color 0.3s;
+    }
+
+    .btn:hover {
+      background-color: #0056b3;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="button-container">
+    <a href="admin.jsp" class="btn">Admin</a>
+    <a href="rlogin.jsp" class="btn">Receptionist</a>
+    <a href="alogin.jsp" class="btn">Manager</a>
+  </div>
+
+</body>
+</html>

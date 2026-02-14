@@ -1,0 +1,20 @@
+SMAP
+checko_jsp.java
+JSP
+*S JSP
+*F
++ 0 checko.jsp
+checko.jsp
++ 1 rheader.jsp
+rheader.jsp
++ 2 footer.jsp
+footer.jsp
+*L
+1,5:54
+1#1,87:58
+5#0,103:145
+109,25:250
+133,11:275
+1#2,26:286
+143#0,4:311
+*E

@@ -1,0 +1,22 @@
+SMAP
+customer1_jsp.java
+JSP
+*S JSP
+*F
++ 0 customer1.jsp
+customer1.jsp
++ 1 rheader.jsp
+rheader.jsp
++ 2 footer.jsp
+footer.jsp
+*L
+1,5:54
+1#1,90:58
+5#0,7:148
+13,47:157
+59,6:204
+65:210,3
+66,18:213
+1#2,26:230
+83#0:255
+*E
